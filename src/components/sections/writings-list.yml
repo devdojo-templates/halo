@@ -1,0 +1,45 @@
+# The visual editor's contract for sections/writings-list.html.
+title: Writing list
+description: Hairline rows of essays fed by the writings collection
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "Latest writing"
+    showDescriptions:
+        type: toggle
+        label: Show descriptions
+        default: "0"
+    showAllLink:
+        type: toggle
+        label: Show the "all writing" link
+        default: "1"
+    allLabel:
+        type: text
+        label: All-writing link label
+        default: "All writing"
+    allLink:
+        type: url
+        label: All-writing link URL
+        default: "/writing"
+    writings:
+        type: repeater
+        label: Writings
+        item_label: title
+        add_button_label: Add writing
+        sub_fields:
+            title:
+                type: text
+                label: Title
+            description:
+                type: textarea
+                label: Description
+            dateFormatted:
+                type: text
+                label: Date
+            readTime:
+                type: text
+                label: Read time
+            link:
+                type: url
+                label: Link

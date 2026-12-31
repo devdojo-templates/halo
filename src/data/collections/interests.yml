@@ -1,0 +1,3 @@
+# Column types for interests.json — the chips on the About page.
+fields:
+    label: { type: text }

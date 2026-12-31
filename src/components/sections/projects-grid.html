@@ -1,0 +1,42 @@
+<Props headingLevel="Selected projects" /><!--
+    The project grid: two columns of pastel artwork cards with the caption
+    below each card. The caption stacks until lg, where the half-width
+    column is finally wide enough to set title left / client and year
+    right without long titles colliding with the meta. Data comes
+    from the global projects collection; each entry's link points at its
+    dynamic detail page under /work.
+-->
+<section id="work" class="pb-4 sm:pb-8">
+    <h2 class="sr-only">{headingLevel}</h2>
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <ul role="list" class="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2">
+            <Foreach projects="item">
+            <If loop.odd>
+            <li data-reveal>
+                <a href="{item.link}" class="group block">
+                    <span class="block overflow-hidden rounded-3xl outline-1 -outline-offset-1 outline-ink/5">
+                        <img src="{item.image}" alt="{item.imageAlt}" width="1600" height="1067" class="aspect-3/2 w-full object-cover transition-transform duration-500 ease-out group-hover:scale-102">
+                    </span>
+                    <span class="mt-4 flex flex-col gap-1 lg:flex-row lg:items-baseline lg:justify-between lg:gap-4">
+                        <span class="text-base font-medium text-ink">{item.title}</span>
+                        <span class="shrink-0 text-sm text-muted">{item.client} · {item.year}</span>
+                    </span>
+                </a>
+            </li>
+            <Else>
+            <li data-reveal class="reveal-1">
+                <a href="{item.link}" class="group block">
+                    <span class="block overflow-hidden rounded-3xl outline-1 -outline-offset-1 outline-ink/5">
+                        <img src="{item.image}" alt="{item.imageAlt}" width="1600" height="1067" class="aspect-3/2 w-full object-cover transition-transform duration-500 ease-out group-hover:scale-102">
+                    </span>
+                    <span class="mt-4 flex flex-col gap-1 lg:flex-row lg:items-baseline lg:justify-between lg:gap-4">
+                        <span class="text-base font-medium text-ink">{item.title}</span>
+                        <span class="shrink-0 text-sm text-muted">{item.client} · {item.year}</span>
+                    </span>
+                </a>
+            </li>
+            </If>
+            </Foreach>
+        </ul>
+    </div>
+</section>

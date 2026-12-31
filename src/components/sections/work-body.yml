@@ -1,0 +1,6 @@
+# The visual editor's contract for sections/work-body.html.
+# The body HTML is bound from the project entry — edit it in the Content
+# drawer; nothing is per-instance here.
+title: Case-study body
+description: The project entry's rich content in the reading column
+fields: false

@@ -1,0 +1,21 @@
+<Props
+    code="404"
+    heading="This page drifted off"
+    message="The link may be old, or the page may have moved. The work is still where it always was."
+    buttonLabel="Back to projects"
+    buttonLink="/"
+/><!--
+    The 404 — a quiet apology under the aurora, with one way home. Left
+    aligned like every other section, so it sits under the identity hero
+    instead of drifting to the centre of the page on its own.
+-->
+<section class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <p class="font-display text-7xl font-semibold tracking-tight text-faint">{code}</p>
+        <h2 class="mt-4 max-w-[24ch] font-display text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{heading}</h2>
+        <p class="mt-4 max-w-[48ch] text-lg/7 text-pretty text-muted sm:text-base/7">{message}</p>
+        <div class="mt-8">
+            <a href="{buttonLink}" class="inline-flex rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-ink hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">{buttonLabel}</a>
+        </div>
+    </div>
+</section>

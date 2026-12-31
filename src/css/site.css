@@ -1,0 +1,255 @@
+/*
+    Halo — tokens, the aurora wash, the reveal system, and prose.
+
+    Inlined after Tailwind by the layout's vite call, so everything here
+    applies to every page. The tokens become real utilities: bg-canvas,
+    bg-surface, text-ink, text-muted, text-faint, border-line, bg-accent,
+    text-accent-ink, the five aurora tints, font-display, font-sans.
+
+    Light-only by design — the pastel-on-paper calm IS the template.
+*/
+
+@import "tailwindcss";
+
+@theme {
+    /* Ground */
+    --color-canvas: #fafafa;
+    --color-surface: #ffffff;
+    --color-line: rgb(10 20 32 / 0.08);
+
+    /* Text */
+    --color-ink: #0a1420;
+    --color-muted: #5b6672;
+    --color-faint: color-mix(in oklab, #5b6672 78%, #fafafa);
+
+    /* The one solid pill */
+    --color-accent: #0a1420;
+    --color-accent-ink: #fafafa;
+
+    /* The aurora — decorative tints only, never for text */
+    --color-aurora-lavender: #c9b8f4;
+    --color-aurora-sky: #b7d3f3;
+    --color-aurora-blush: #f4c6de;
+    --color-aurora-mint: #c9ead9;
+    --color-aurora-peach: #f7ddc0;
+
+    /* The halo mark's gradient — the aurora at full saturation */
+    --color-halo-1: #8b5cf6;
+    --color-halo-2: #38bdf8;
+    --color-halo-3: #f472b6;
+
+    /* Type — Manrope carries the whole site */
+    --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+    /* One easing family for everything that moves */
+    --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+html {
+    background-color: var(--color-canvas);
+    color-scheme: light;
+    scrollbar-color: color-mix(in oklab, var(--color-muted) 45%, var(--color-canvas)) transparent;
+}
+
+/* One stray wide element must never give the page a sideways scroll. */
+body {
+    overflow-x: clip;
+}
+
+::selection {
+    background-color: var(--color-ink);
+    color: var(--color-canvas);
+}
+
+/*
+    One focus ring for the whole site. No border-radius here — the outline
+    already follows each element's own radius, and setting it would square
+    off every rounded-full pill the moment it takes keyboard focus.
+*/
+:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+}
+
+/* Headings that skip an explicit font class still speak the display voice. */
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+}
+
+/*
+    The aurora wash — a soft multi-hue glow pinned to the top of the page,
+    fading out well before the content gets dense. The anchors sit left of
+    the right edge on purpose: at desktop widths the wash has to reach
+    behind the hero, or the signature element is a smudge in a corner
+    nothing occupies. Pure decoration, so it never intercepts the pointer.
+*/
+.aurora {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 34rem;
+    pointer-events: none;
+    background:
+        radial-gradient(38rem 22rem at 72% -4rem, color-mix(in oklab, var(--color-aurora-lavender) 88%, transparent), transparent 70%),
+        radial-gradient(34rem 20rem at 50% -6rem, color-mix(in oklab, var(--color-aurora-sky) 78%, transparent), transparent 70%),
+        radial-gradient(30rem 18rem at 92% 6rem, color-mix(in oklab, var(--color-aurora-blush) 60%, transparent), transparent 70%);
+    filter: blur(28px);
+    mask-image: linear-gradient(to bottom, black 55%, transparent);
+}
+
+/*
+    The halo mark — a perfect circle whose gradient border slowly spins.
+    The conic gradient is masked down to a ring, and rotating the element
+    rotates the gradient; the circle itself never appears to move. Sized
+    by the usual size-* utilities wherever it's used.
+*/
+.halo-mark {
+    display: inline-block;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, var(--color-halo-1), var(--color-halo-2), var(--color-halo-3), var(--color-halo-1));
+    -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--halo-stroke, 2.5px)), #000 calc(100% - var(--halo-stroke, 2.5px) + 0.5px));
+    mask: radial-gradient(farthest-side, transparent calc(100% - var(--halo-stroke, 2.5px)), #000 calc(100% - var(--halo-stroke, 2.5px) + 0.5px));
+    animation: halo-spin 6s linear infinite;
+}
+
+/*
+    The halo border — the same spinning gradient as a border around a
+    photo (the hero avatar). The gradient disc lives on a ::before layer
+    behind the image, so the ring animates while the photo stays still.
+*/
+.halo-border {
+    position: relative;
+    display: inline-flex;
+    border-radius: 50%;
+    padding: 3px;
+    isolation: isolate;
+}
+
+.halo-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, var(--color-halo-1), var(--color-halo-2), var(--color-halo-3), var(--color-halo-1));
+    animation: halo-spin 6s linear infinite;
+    z-index: -1;
+}
+
+@keyframes halo-spin {
+    to { rotate: 360deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .halo-mark,
+    .halo-border::before {
+        animation: none;
+    }
+}
+
+/*
+    The reveal system. main.js adds .js to the html element before first
+    paint, then an IntersectionObserver flips .is-visible as each
+    [data-reveal] scrolls into view. Without JavaScript nothing is ever
+    hidden; with reduced motion everything is instantly visible.
+*/
+.js [data-reveal] {
+    opacity: 0;
+    translate: 0 12px;
+    transition:
+        opacity 0.6s var(--ease-out-quart),
+        translate 0.6s var(--ease-out-quart);
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.reveal-1 { --reveal-delay: 70ms; }
+.reveal-2 { --reveal-delay: 140ms; }
+.reveal-3 { --reveal-delay: 210ms; }
+.reveal-4 { --reveal-delay: 280ms; }
+
+@media (prefers-reduced-motion: reduce) {
+    .js [data-reveal] {
+        opacity: 1;
+        translate: 0 0;
+        transition: none;
+    }
+}
+
+/*
+    Prose — writing and case-study bodies arrive as raw HTML from the
+    collections, so the elements are styled here with the theme variables.
+*/
+.prose {
+    font-size: var(--text-base);
+    line-height: --spacing(7);
+    color: var(--color-muted);
+}
+
+.prose > * + * {
+    margin-top: --spacing(5);
+}
+
+.prose h2,
+.prose h3 {
+    font-family: var(--font-display);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-ink);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.prose h2 {
+    font-size: var(--text-xl);
+    margin-top: --spacing(12);
+}
+
+.prose h3 {
+    font-size: var(--text-lg);
+    margin-top: --spacing(10);
+}
+
+.prose strong {
+    color: var(--color-ink);
+    font-weight: var(--font-weight-semibold);
+}
+
+.prose a {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: color-mix(in oklab, var(--color-ink) 30%, transparent);
+}
+
+@variant hover {
+    .prose a {
+        text-decoration-color: var(--color-ink);
+    }
+}
+
+.prose ul,
+.prose ol {
+    padding-left: --spacing(5);
+}
+
+.prose ul {
+    list-style: disc;
+}
+
+.prose ol {
+    list-style: decimal;
+}
+
+.prose li + li {
+    margin-top: --spacing(2);
+}
+
+.prose blockquote {
+    border-left: 2px solid var(--color-line);
+    padding-left: --spacing(5);
+    color: var(--color-ink);
+    font-weight: var(--font-weight-medium);
+}

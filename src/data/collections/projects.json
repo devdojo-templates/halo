@@ -1,0 +1,62 @@
+[
+    {
+        "slug": "meridian",
+        "title": "Making sense of money",
+        "client": "Meridian",
+        "year": "2026",
+        "image": "/images/meridian.jpg",
+        "imageAlt": "The Meridian dashboard — a dark navy balance card floating on a lavender-and-sky gradient",
+        "link": "/work/meridian",
+        "description": "A personal-finance dashboard that answers the only question people actually have: am I okay this month?",
+        "role": "Product Designer",
+        "timeline": "Jan – Apr 2026",
+        "team": "Me and 3 engineers",
+        "platform": "Web app",
+        "content": "<h2>The problem</h2><p>Meridian had the data — every account, every transaction, categorized and charted. What users didn't have was an answer. Session recordings showed the same loop: open the app, glance at the balance, scroll past the charts, close the app. All that analysis, and nobody felt any calmer about their money.</p><h2>The approach</h2><p>We reframed the home screen around a single sentence: <strong>you're on track this month</strong> — or you're not, and here's the one thing throwing it off. The balance became the headline, the progress bar underneath it became the story, and everything else earned its place only if it changed that sentence.</p><p>The hardest part was subtraction. Six chart types became one weekly spending bar. Fourteen categories collapsed into the four people actually think in. Every removal was fought for with usage data and won.</p><h2>What shipped</h2><p>A home screen that loads to an answer, not a dashboard. Weekly check-in sessions went up 3×, and average session length went <em>down</em> — which was the point. People stopped studying their money and started trusting it.</p>"
+    },
+    {
+        "slug": "wavelength",
+        "title": "A calmer way to listen",
+        "client": "Wavelength",
+        "year": "2025",
+        "image": "/images/wavelength.jpg",
+        "imageAlt": "Three Wavelength phone screens — now playing, discovery, and queue — on a blush-and-peach gradient",
+        "link": "/work/wavelength",
+        "description": "A music app that recommends less, so the music you do find actually stays with you.",
+        "role": "Lead Designer",
+        "timeline": "Jun – Nov 2025",
+        "team": "Me, 2 engineers, 1 researcher",
+        "platform": "iOS & Android",
+        "content": "<h2>The problem</h2><p>Streaming apps optimize for more — more rows, more mixes, more autoplay. Wavelength's founders believed the endless feed was why nothing stuck: when everything plays, nothing matters. They wanted an app for people who miss the feeling of wearing an album out.</p><h2>The approach</h2><p>We designed around scarcity. Discovery became a weekly ritual of just seven recommendations, presented one at a time with room to breathe — cover art at full width, one paragraph on why this record, no skip-to-next reflex. The now-playing screen dropped every social feature and kept lyrics, credits, and a single queue.</p><p>Restraint like that only works if the surfaces feel considered, so we spent most of the visual budget on typography and motion: soft transitions between screens, album palettes tinting the player, nothing bouncing for attention.</p><h2>What shipped</h2><p>Listeners finished albums 2.4× more often than on their previous app, and the weekly seven became the product's identity. The lesson I keep from this one: a feature you remove is a decision you get to design.</p>"
+    },
+    {
+        "slug": "fieldnote",
+        "title": "Designing a place to think",
+        "client": "Personal project",
+        "year": "2025",
+        "image": "/images/fieldnote.jpg",
+        "imageAlt": "The Fieldnote editor — a serene white writing window on a mint-and-sky gradient",
+        "link": "/work/fieldnote",
+        "description": "A journaling app with one job: get the thought down before it evaporates.",
+        "role": "Design & build",
+        "timeline": "Spring 2025",
+        "team": "Just me",
+        "platform": "Web & desktop",
+        "content": "<h2>Why build it</h2><p>Every notes app I tried wanted to be a second brain. I wanted a first draft — somewhere the cursor is already blinking before I've finished deciding to write. Fieldnote started as a weekend build with one rule: from cold start to typing in under a second.</p><h2>The approach</h2><p>The editor opens to today. No file tree, no titles required, no formatting toolbar until you select text. Entries file themselves by date, and a thin sidebar of past days is the only navigation. The typography does the organizing: one measure, one size, generous leading.</p><p>Being my own client cut both ways. I shipped faster without a roadmap, but every clever idea had to survive a week of my own daily use — most didn't. The sync engine outlived four different sidebar designs.</p><h2>Where it landed</h2><p>Fieldnote is where most of my writing starts now, including the essays on this site. It taught me more about restraint than any client project: when you use a thing every morning, decoration you loved on Monday is friction by Friday.</p>"
+    },
+    {
+        "slug": "skylark",
+        "title": "Rebooking without the panic",
+        "client": "Skylark",
+        "year": "2024",
+        "image": "/images/skylark.jpg",
+        "imageAlt": "The Skylark rebooking screen and a boarding pass card on a sky-and-lavender gradient",
+        "link": "/work/skylark",
+        "description": "When a flight falls through, Skylark hands you a new one — not a phone queue.",
+        "role": "Product Designer",
+        "timeline": "Feb – Aug 2024",
+        "team": "Me, 4 engineers, 1 PM",
+        "platform": "Mobile app",
+        "content": "<h2>The problem</h2><p>A cancelled flight is the worst moment in travel, and most airline apps make it worse: a red banner, a dead rebooking flow, and a phone number. Skylark wanted the opposite — the app should be calmest exactly when the trip isn't.</p><h2>The approach</h2><p>We designed the disruption flow before the happy path. The moment a cancellation lands, the app has already searched: the first screen is <strong>\"We found you a new flight\"</strong> with the best option pre-selected, two alternates behind it, and one confirm button. No search form, no fare matrix, no decisions the traveler doesn't need.</p><p>The tone mattered as much as the flow. We wrote every string for someone reading at a gate with 4% battery: short sentences, times in bold, nothing cute. The boarding pass updates itself and says so.</p><h2>What shipped</h2><p>Rebooking through the app went from 12% of disruptions to 71%, and support calls during irregular operations dropped by half. It remains the project I point to when someone asks what design is for: the interface absorbed the panic so the traveler didn't have to.</p>"
+    }
+]

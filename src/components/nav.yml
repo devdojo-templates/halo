@@ -1,0 +1,20 @@
+# The visual editor's contract for components/nav.html.
+title: Tab nav
+description: The floating pill tabs — links live in site.json's nav_links
+fields:
+    links:
+        type: repeater
+        label: Tabs
+        item_label: label
+        add_button_label: Add tab
+        source: site.nav_links
+        sub_fields:
+            key:
+                type: text
+                label: Tab key (matches the page's active setting)
+            label:
+                type: text
+                label: Label
+            href:
+                type: url
+                label: Link

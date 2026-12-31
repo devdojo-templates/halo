@@ -1,0 +1,4 @@
+# Column types for values.json — the values grid on the About page.
+fields:
+    title: { type: text }
+    description: { type: textarea }

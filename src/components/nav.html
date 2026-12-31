@@ -1,0 +1,22 @@
+<Props links active="" /><!--
+    The floating tab nav — the signature chrome. A centered pill container
+    fixed to the top of the viewport; the halo mark leads, the tabs follow.
+    The active tab is a raised white pill; weight never changes between
+    states. Links live in src/data/site.json (nav_links), and each
+    page names its own tab via the layout's active prop.
+-->
+<nav aria-label="Main" class="pointer-events-none fixed inset-x-0 top-4 z-50 flex justify-center px-5">
+    <div class="pointer-events-auto flex max-w-full items-center gap-1 overflow-x-auto rounded-full bg-surface/70 p-1.5 ring-1 ring-line shadow-lg shadow-ink/5 backdrop-blur-md">
+        <a href="/" aria-label="Homepage" class="flex shrink-0 items-center rounded-full px-3 py-1.5">
+            <span class="halo-mark size-5" aria-hidden="true"></span>
+        </a>
+        <span class="mr-2 h-5 w-px shrink-0 bg-line" aria-hidden="true"></span>
+        <Foreach links="link">
+        <If condition="link.key == active">
+        <a href="{link.href}" aria-current="page" class="shrink-0 rounded-full bg-ink/6 px-4 py-1.5 text-sm font-medium whitespace-nowrap text-ink">{link.label}</a>
+        <Else>
+        <a href="{link.href}" class="shrink-0 rounded-full px-4 py-1.5 text-sm font-medium whitespace-nowrap text-muted hover:text-ink">{link.label}</a>
+        </If>
+        </Foreach>
+    </div>
+</nav>

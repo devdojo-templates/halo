@@ -1,0 +1,21 @@
+# The visual editor's contract for layouts/main.html.
+title: Layout
+description: The document shell — fonts, favicon, aurora wash, tab nav, hero, and footer
+fields:
+    title:
+        type: text
+        label: Page title
+        default: "Home"
+    description:
+        type: textarea
+        label: Meta description
+        rows: 2
+        default: ""
+    active:
+        type: select
+        label: Active tab
+        default: "home"
+        options:
+            home: Projects
+            writing: Writing
+            about: About

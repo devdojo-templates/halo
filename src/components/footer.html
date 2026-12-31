@@ -1,0 +1,48 @@
+<Props
+    name="Noa Winters"
+    bio="Product designer focused on calm interfaces, honest systems, and words that pull their weight."
+    linksHeading="Links"
+    contactHeading="Contact"
+    email="hello@noawinters.com"
+    scheduleLabel="Schedule a call"
+    scheduleLink="https://cal.com"
+    copyright="© 2026 Noa Winters"
+/><!--
+    The footer — the identity block again, the tab links, and the contact
+    column with the copy-email interaction (main.js flips the label to
+    "Copied!"; without JavaScript the link simply opens the mail app).
+-->
+<footer class="border-t border-line">
+    <div class="mx-auto w-full max-w-5xl px-5 py-14 sm:px-8 sm:py-16">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-4 sm:gap-8">
+            <div class="sm:col-span-2">
+                <a href="/" aria-label="Homepage" class="inline-flex">
+                    <span class="halo-mark size-6" aria-hidden="true"></span>
+                </a>
+                <p class="mt-4 font-display text-base font-semibold text-ink">{name}</p>
+                <p class="mt-2 max-w-[36ch] text-base/6 text-pretty text-muted sm:text-sm/6">{bio}</p>
+            </div>
+            <nav aria-label="Footer">
+                <h2 class="text-sm font-medium text-ink">{linksHeading}</h2>
+                <ul role="list" class="mt-4 space-y-3">
+                    <Foreach site.nav_links="link">
+                    <li><a href="{link.href}" class="text-base font-normal text-muted hover:text-ink sm:text-sm">{link.label}</a></li>
+                    </Foreach>
+                </ul>
+            </nav>
+            <div>
+                <h2 class="text-sm font-medium text-ink">{contactHeading}</h2>
+                <ul role="list" class="mt-4 space-y-3">
+                    <li>
+                        <a href="mailto:{email}" data-copy-email="{email}" class="group inline-flex items-center gap-2 text-base font-normal text-muted hover:text-ink sm:text-sm">
+                            <span data-copy-label>{email}</span>
+                            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="size-3.5 shrink-0 opacity-0 transition-opacity duration-200 ease-out group-hover:opacity-100 group-focus-visible:opacity-100"><path d="M5.5 5.5V3.75c0-.69.56-1.25 1.25-1.25h5.5c.69 0 1.25.56 1.25 1.25v5.5c0 .69-.56 1.25-1.25 1.25H10.5M3.75 5.5h5.5c.69 0 1.25.56 1.25 1.25v5.5c0 .69-.56 1.25-1.25 1.25h-5.5c-.69 0-1.25-.56-1.25-1.25v-5.5c0-.69.56-1.25 1.25-1.25Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </li>
+                    <li><a href="{scheduleLink}" target="_blank" rel="noopener" class="text-base font-normal text-muted hover:text-ink sm:text-sm">{scheduleLabel}</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="mt-12 border-t border-line pt-6 text-sm text-muted">{copyright}</p>
+    </div>
+</footer>

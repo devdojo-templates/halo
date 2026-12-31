@@ -1,0 +1,47 @@
+[
+    {
+        "slug": "interfaces-should-earn-attention",
+        "title": "Interfaces should earn attention",
+        "description": "Most screens ask for more attention than they've earned. The good ones spend yours like it's their own money.",
+        "dateFormatted": "Aug 12, 2026",
+        "readTime": "4 min read",
+        "link": "/writing/interfaces-should-earn-attention",
+        "content": "<p>Every interface makes a claim on your attention before it has done anything to deserve it. A badge, a banner, a bouncing dot — each one says <em>look at me first</em>, and none of them asked what you came to do.</p><p>The screens I admire run the other way. They assume your attention is expensive, borrowed, and about to be reclaimed. So they answer the question you arrived with in the first second, and they make everything else optional. Quiet isn't a style choice; it's an accounting decision.</p><h2>The attention ledger</h2><p>Here's the exercise I run on every screen I design: list everything on it that moves, glows, counts, or interrupts. Each one is a withdrawal from the user's attention. Now list what the user gets back from each. Most screens are wildly overdrawn — six withdrawals for one deposit.</p><p>The fix is rarely visual. You don't calm a screen by softening its colors; you calm it by removing its claims. A notification that can wait a day shouldn't exist as a notification. A metric nobody acts on isn't information, it's texture.</p><h2>Earning it back</h2><p>What does earning attention look like? It looks like a flight app that has already found your new flight before you open it. A finance app that leads with <strong>you're fine this month</strong>. An editor with the cursor already blinking. The product did work before it asked you to look.</p><p>That's the trade I want every screen I ship to offer: give me a glance, get back an answer. Anything asking for more than a glance had better be worth a read.</p>"
+    },
+    {
+        "slug": "notes-on-quiet-design",
+        "title": "Notes on quiet design",
+        "description": "Quiet is not the absence of decisions. It's the presence of about a hundred of them, all pointing the same way.",
+        "dateFormatted": "Jun 30, 2026",
+        "readTime": "3 min read",
+        "link": "/writing/notes-on-quiet-design",
+        "content": "<p>People mistake quiet design for minimalism, and minimalism for removing things until it looks expensive. But quiet isn't what's missing — it's what's aligned. A quiet room can be full of furniture; it just isn't full of arguments.</p><h2>What quiet is made of</h2><p>One type scale, held everywhere, even when a screen wants an exception. One easing curve, so every movement feels like the same material bending. One accent, spent rarely enough that it still means something. Margins that agree with each other across pages the user will never see side by side — but would feel it if they didn't.</p><p>None of these decisions is visible on its own. That's the point. Loud design is decisions you can see; quiet design is decisions you can only feel.</p><h2>The hard part</h2><p>Quiet is fragile in a way loud never is. One off-scale heading, one button that animates differently, one gratuitous gradient — and the spell breaks. Which means quiet design is mostly maintenance: saying no, again, politely, to the fiftieth reasonable exception.</p><p>It's the least glamorous work I do, and the most valuable. Anyone can make a screen that demands attention. Making one that deserves trust takes a hundred small agreements, kept.</p>"
+    },
+    {
+        "slug": "the-case-for-slower-software",
+        "title": "The case for slower software",
+        "description": "Not slower to load — slower to demand. Software that moves at the speed of a person thinking.",
+        "dateFormatted": "Apr 18, 2026",
+        "readTime": "5 min read",
+        "link": "/writing/the-case-for-slower-software",
+        "content": "<p>Let me be precise, because \"slow software\" sounds like a bug report: I want software that loads instantly and then <em>waits</em>. The speed problem in most products isn't latency — it's urgency. Everything arrives fast and then immediately wants something back.</p><h2>Urgency is a design material</h2><p>Autoplay, streaks, unread counts, expiring offers — these are urgency mechanics, and they work, in the way that shouting works. Products use them because attention captured today shows up in this quarter's chart, and trust lost slowly shows up in nobody's.</p><p>But watch someone use a product built on urgency. They move fast and shallow, clearing states rather than doing work. The interface has set the tempo, and the tempo is panic.</p><h2>Setting a human tempo</h2><p>The alternative isn't friction — it's patience. A weekly rhythm instead of a daily streak. Seven good recommendations instead of an infinite feed. A digest that arrives when you asked, not when an algorithm got nervous about your engagement.</p><p>When we rebuilt a music app around exactly this — seven albums a week, no autoplay, nothing expiring — listeners didn't leave. They finished more of what they started. It turns out people can tell when software respects their pace, the same way you can tell when a conversation partner is actually listening.</p><p>Fast to respond, slow to demand. That's the tempo I'm designing for now.</p>"
+    },
+    {
+        "slug": "shipping-a-design-system-nobody-hates",
+        "title": "Shipping a design system nobody hates",
+        "description": "The systems that survive aren't the most complete ones. They're the ones that made the next screen easier to build than to improvise.",
+        "dateFormatted": "Feb 2, 2026",
+        "readTime": "4 min read",
+        "link": "/writing/shipping-a-design-system-nobody-hates",
+        "content": "<p>Every design system I've seen fail failed the same way: it was built as a library when it needed to be built as a bargain. The bargain is simple — use the system, and your screen gets easier to build and harder to get wrong. Break that bargain once and engineers will route around you forever.</p><h2>Start from the screen, not the token</h2><p>The tempting way to start is bottom-up: colors, then type, then spacing, then components, then — eighteen months later — a screen. We started with the three screens the team built most often and worked backwards. If a token didn't earn its place on a real screen, it didn't ship. The system stayed small and suspiciously useful.</p><h2>Name things after decisions</h2><p>A color called <code>blue-600</code> tells you what it is. A color called <code>accent</code> tells you what it's <em>for</em> — and quietly forbids you from using it as decoration. The renaming sounds cosmetic; it's actually the whole game. Every token name is a tiny piece of design judgment that ships with the system and works while you sleep.</p><h2>Let it be wrong in public</h2><p>The healthiest thing we did was a monthly hour where anyone could bring a screen the system made worse. Sometimes the screen was wrong; often the system was. Fixing it in public kept the bargain visible: this thing bends toward your work, so use it.</p><p>Completeness was never the goal. A system nobody hates is a system people reach for on a deadline — that's the only adoption metric that matters.</p>"
+    },
+    {
+        "slug": "writing-is-a-design-tool",
+        "title": "Writing is a design tool",
+        "description": "The fastest way to find the flaw in a flow is to write the sentence it forces you to say out loud.",
+        "dateFormatted": "Nov 20, 2025",
+        "readTime": "3 min read",
+        "link": "/writing/writing-is-a-design-tool",
+        "content": "<p>Before I design a screen, I write it. Not a spec — the screen itself, as prose. \"You open the app. It says you're on track this month. One tap shows the thing that's off.\" If the paragraph reads clean, the flow usually is. If the paragraph needs a second sentence to explain the first, the screen will need a tooltip, and the tooltip means I've already lost.</p><h2>Prose is a ruthless prototype</h2><p>A mockup can hide a confused idea behind good typography — I know because I've done it. Prose can't. Writing \"then the user chooses between the plan that's recommended and the plan that's popular\" exposes the nonsense immediately: recommended by whom? popular with whom? Why are these different? The sentence collapses, and it takes the flow down with it, twenty minutes into the project instead of twenty days.</p><h2>Interface copy is interface</h2><p>The words on the screen aren't decoration on the design — on most screens they <em>are</em> the design. \"We found you a new flight\" is a different product than \"Rebooking options available.\" Same feature, same data, different amount of panic absorbed on the user's behalf.</p><p>So my process now runs words-first: write the screen, read it aloud, fix the sentence, then draw the thing the sentence describes. The visual work goes faster and argues less. It turns out most design debates are actually writing debates wearing a trench coat.</p>"
+    }
+]

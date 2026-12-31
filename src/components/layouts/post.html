@@ -1,0 +1,49 @@
+<Props title="Untitled" description="" backLabel="Projects" backLink="/" /><!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{title} · {site.name}</title>
+    <meta name="description" content="{description}">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    <!-- Manrope carries the whole site — display and body from one family. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Loads Tailwind plus the token layer, aurora, and motion system in src/css/site.css -->
+    <Vite src="src/css/site.css" />
+
+    <!-- Flag JS support before first paint so the scroll reveals never flash (see main.js) -->
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="/js/main.js" defer></script>
+</head>
+<body class="relative min-h-dvh bg-canvas font-sans text-ink antialiased" data-instant-navigation>
+
+    <!-- The pastel wash — quieter here, but the site stays one surface. -->
+    <div class="aurora opacity-60" aria-hidden="true"></div>
+
+    <!-- Detail pages trade the tab nav for a single way back. -->
+    <header class="relative">
+        <div class="mx-auto flex w-full max-w-5xl items-center justify-between px-5 pt-6 sm:px-8">
+            <a href="{backLink}" class="inline-flex items-center gap-2 rounded-full bg-ink/6 py-1.5 pr-4 pl-3 text-sm font-medium text-ink hover:bg-ink/10">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="size-3.5 shrink-0"><path d="M9.5 3.5 5 8l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                {backLabel}
+            </a>
+            <a href="/" aria-label="Homepage" class="inline-flex">
+                <span class="halo-mark size-5" aria-hidden="true"></span>
+            </a>
+        </div>
+    </header>
+
+    <main class="isolate">
+        <Slot />
+    </main>
+
+    <Footer/>
+
+</body>
+</html>

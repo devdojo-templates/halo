@@ -1,0 +1,27 @@
+<Props
+    avatar="/images/avatar.jpg"
+    avatarAlt="Portrait of Noa Winters"
+    name="Noa Winters"
+    bio="Product designer focused on calm interfaces, honest systems, and words that pull their weight."
+    primaryLabel="My latest work"
+    primaryLink="/work/meridian"
+    secondaryLabel="Let's chat"
+    secondaryLink="mailto:hello@noawinters.com"
+/><!--
+    The persistent identity hero — pinned above every top-level page while
+    the tabs swap the content below it. The whole site reads as one
+    profile card; never bury this block under another section.
+-->
+<section class="relative">
+    <div class="mx-auto w-full max-w-5xl px-5 pt-28 pb-6 sm:px-8 sm:pt-36 sm:pb-10">
+        <span class="halo-border">
+            <img src="{avatar}" alt="{avatarAlt}" width="160" height="160" class="size-14 rounded-full object-cover">
+        </span>
+        <h1 class="mt-5 max-w-[24ch] font-display text-4xl font-semibold tracking-tight text-balance sm:text-5xl">{name}</h1>
+        <p class="mt-4 max-w-[44ch] text-lg/7 text-pretty text-muted sm:text-base/7">{bio}</p>
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="{primaryLink}" class="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-ink hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">{primaryLabel}</a>
+            <a href="{secondaryLink}" class="rounded-full px-4 py-2.5 text-sm font-medium text-muted hover:bg-ink/5 hover:text-ink">{secondaryLabel}</a>
+        </div>
+    </div>
+</section>

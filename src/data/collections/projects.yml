@@ -1,0 +1,16 @@
+# Column types for projects.json — the source of truth the builder reads:
+# the Content drawer and any repeater listing this collection use these.
+fields:
+    slug: { type: text }
+    title: { type: text }
+    client: { type: text }
+    year: { type: text }
+    image: { type: image }
+    imageAlt: { type: text }
+    link: { type: url }
+    description: { type: textarea }
+    role: { type: text }
+    timeline: { type: text }
+    team: { type: text }
+    platform: { type: text }
+    content: { type: richtext }

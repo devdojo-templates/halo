@@ -1,0 +1,10 @@
+# The visual editor's contract for sections/work-more.html.
+# The rows are bound from the projects collection via the dynamic page;
+# only the heading is per-instance.
+title: Explore more
+description: Links to the other case studies below a project page
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "Explore more"

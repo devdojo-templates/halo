@@ -1,0 +1,25 @@
+# The visual editor's contract for sections/not-found.html.
+title: Not found
+description: The 404 message with one way home
+fields:
+    code:
+        type: text
+        label: Status code
+        default: "404"
+    heading:
+        type: text
+        label: Heading
+        default: "This page drifted off"
+    message:
+        type: textarea
+        label: Message
+        rows: 2
+        default: "The link may be old, or the page may have moved. The work is still where it always was."
+    buttonLabel:
+        type: text
+        label: Button label
+        default: "Back to projects"
+    buttonLink:
+        type: url
+        label: Button link
+        default: "/"

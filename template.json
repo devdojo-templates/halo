@@ -1,0 +1,16 @@
+{
+    "name": "Halo",
+    "dialect": "html",
+    "description": "A pastel-washed personal portfolio where your identity stays pinned above tabbed projects, writings, and an about page.",
+    "icon": "🪐",
+    "repo": "https://github.com/devdojo-templates/halo",
+    "order": 29,
+    "category": "portfolio",
+    "theme": "light",
+    "accent": "#c9b8f4",
+    "pages": [
+        "Home",
+        "Writing",
+        "About"
+    ]
+}

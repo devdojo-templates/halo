@@ -1,0 +1,20 @@
+# The visual editor's contract for sections/values-grid.html.
+title: Values grid
+description: A hairline-divided grid of working principles fed by the values collection
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "How I work"
+    values:
+        type: repeater
+        label: Values
+        item_label: title
+        add_button_label: Add value
+        sub_fields:
+            title:
+                type: text
+                label: Title
+            description:
+                type: textarea
+                label: Description

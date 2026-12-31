@@ -1,0 +1,35 @@
+# The visual editor's contract for sections/about-intro.html.
+title: About intro
+description: A tilted polaroid beside the introduction paragraphs
+fields:
+    photo:
+        type: image
+        label: Photo
+        default: "/images/about.jpg"
+    photoAlt:
+        type: text
+        label: Photo alt text
+        default: "Noa writing in a notebook at a desk by the window"
+    photoCaption:
+        type: text
+        label: Photo caption
+        default: "Morning pages, most days"
+    heading:
+        type: text
+        label: Heading
+        default: "I design the quiet parts of software"
+    paragraphOne:
+        type: textarea
+        label: First paragraph
+        rows: 3
+        default: "I'm a product designer working on tools people open every day — finance apps, listening apps, the software that should fade into routine. Most of my work is deciding what a screen doesn't need."
+    paragraphTwo:
+        type: textarea
+        label: Second paragraph
+        rows: 3
+        default: "I started out writing, and it never left the process: I draft every flow as prose before I draw it. If the sentence is confusing, the screen will be too — and sentences are cheaper to fix."
+    paragraphThree:
+        type: textarea
+        label: Third paragraph
+        rows: 3
+        default: "Away from the desk I shoot film, keep too many notebooks, and read the kind of magazines that arrive twice a year. All of it feeds back into the work eventually."

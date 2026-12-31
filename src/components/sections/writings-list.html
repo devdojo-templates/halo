@@ -1,0 +1,45 @@
+<Props
+    heading="Latest writing"
+    showDescriptions="0"
+    showAllLink="1"
+    allLabel="All writing"
+    allLink="/writing"
+/><!--
+    The writing list: quiet hairline rows under a small heading — the
+    editorial counterweight to the project cards. Home shows the compact
+    rows; the Writing page turns on the descriptions. Data comes from the
+    global writings collection.
+-->
+<section class="py-14 sm:py-20">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <div class="flex items-baseline justify-between gap-4" data-reveal>
+            <h2 class="font-display text-2xl font-semibold tracking-tight text-balance">{heading}</h2>
+            <If condition="showAllLink == '1'">
+            <a href="{allLink}" class="group inline-flex items-center gap-1.5 text-sm font-medium text-muted hover:text-ink">
+                {allLabel}
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="size-3.5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5"><path d="M6.5 3.5 11 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            </If>
+        </div>
+        <ul role="list" class="mt-6 border-t border-line">
+            <Foreach writings="item">
+            <li class="border-b border-line" data-reveal>
+                <a href="{item.link}" class="group flex flex-col gap-1 py-5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+                    <span class="min-w-0">
+                        <span class="text-base font-medium text-ink group-hover:underline group-hover:underline-offset-4">{item.title}</span>
+                        <If condition="showDescriptions == '1'">
+                        <span class="mt-1 block max-w-[64ch] text-base/6 text-pretty text-muted sm:text-sm/6">{item.description}</span>
+                        </If>
+                    </span>
+                    <span class="flex shrink-0 items-center gap-3 text-sm text-muted">
+                        <span>{item.dateFormatted}</span>
+                        <span aria-hidden="true" class="text-faint">·</span>
+                        <span>{item.readTime}</span>
+                        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" class="size-3.5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5"><path d="M6.5 3.5 11 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+            </li>
+            </Foreach>
+        </ul>
+    </div>
+</section>

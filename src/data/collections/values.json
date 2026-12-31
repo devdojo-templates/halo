@@ -1,0 +1,18 @@
+[
+    {
+        "title": "Clarity first",
+        "description": "If a screen needs a tooltip to explain itself, the screen is the bug. I'd rather cut a feature than caption it."
+    },
+    {
+        "title": "Words are design",
+        "description": "I write the interface before I draw it. Most flow problems are sentence problems, and sentences are cheaper to fix."
+    },
+    {
+        "title": "Calm by default",
+        "description": "Attention is borrowed, not owned. Nothing on my screens moves, counts, or glows unless it earns the interruption."
+    },
+    {
+        "title": "Finish the details",
+        "description": "The empty state, the error copy, the focus ring — the parts nobody demos are the parts people live with."
+    }
+]

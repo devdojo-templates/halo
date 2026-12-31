@@ -1,0 +1,6 @@
+# The visual editor's contract for sections/writing-header.html.
+# The essay entry is bound from the dynamic page — edit it in the Content
+# drawer; nothing is per-instance here.
+title: Essay header
+description: Date, title, and standfirst for a writing page
+fields: false

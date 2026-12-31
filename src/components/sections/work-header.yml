@@ -1,0 +1,22 @@
+# The visual editor's contract for sections/work-header.html.
+# The project entry itself is bound from the dynamic page — edit it in the
+# Content drawer; these fields are the meta labels only.
+title: Case-study header
+description: Client, title, artwork, and the meta row for a project page
+fields:
+    roleLabel:
+        type: text
+        label: Role label
+        default: "Role"
+    timelineLabel:
+        type: text
+        label: Timeline label
+        default: "Timeline"
+    teamLabel:
+        type: text
+        label: Team label
+        default: "Team"
+    platformLabel:
+        type: text
+        label: Platform label
+        default: "Platform"

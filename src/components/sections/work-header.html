@@ -1,0 +1,51 @@
+<Props
+    client=""
+    year=""
+    title=""
+    description=""
+    image=""
+    imageAlt=""
+    role=""
+    timeline=""
+    team=""
+    platform=""
+    roleLabel="Role"
+    timelineLabel="Timeline"
+    teamLabel="Team"
+    platformLabel="Platform"
+/><!--
+    The case-study header: client and year, the title, the one-line pitch,
+    the artwork, then the meta row. The entry's fields arrive as bound
+    attributes from the dynamic work page — edit the entry in the Content
+    drawer; only the meta labels are per-instance fields here.
+-->
+<section class="pt-10 sm:pt-14">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <p class="text-sm font-medium text-muted">{client} · {year}</p>
+        <h1 class="mt-3 max-w-[22ch] font-display text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{title}</h1>
+        <p class="mt-4 max-w-[52ch] text-lg/7 text-pretty text-muted sm:text-base/7">{description}</p>
+
+        <div class="mt-10 overflow-hidden rounded-3xl outline-1 -outline-offset-1 outline-ink/5" data-reveal>
+            <img src="{image}" alt="{imageAlt}" width="1600" height="1067" class="aspect-3/2 w-full object-cover">
+        </div>
+
+        <dl class="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 border-t border-line pt-8 sm:grid-cols-4">
+            <div>
+                <dt class="text-sm text-muted">{roleLabel}</dt>
+                <dd class="mt-1 text-base font-medium text-ink sm:text-sm">{role}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">{timelineLabel}</dt>
+                <dd class="mt-1 text-base font-medium text-ink sm:text-sm">{timeline}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">{teamLabel}</dt>
+                <dd class="mt-1 text-base font-medium text-ink sm:text-sm">{team}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">{platformLabel}</dt>
+                <dd class="mt-1 text-base font-medium text-ink sm:text-sm">{platform}</dd>
+            </div>
+        </dl>
+    </div>
+</section>

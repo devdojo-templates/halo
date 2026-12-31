@@ -1,0 +1,32 @@
+# The visual editor's contract for sections/projects-grid.html.
+title: Project grid
+description: Two columns of pastel artwork cards fed by the projects collection
+fields:
+    headingLevel:
+        type: text
+        label: Hidden section heading (screen readers)
+        default: "Selected projects"
+    projects:
+        type: repeater
+        label: Projects
+        item_label: title
+        add_button_label: Add project
+        sub_fields:
+            title:
+                type: text
+                label: Title
+            client:
+                type: text
+                label: Client
+            year:
+                type: text
+                label: Year
+            image:
+                type: image
+                label: Card artwork
+            imageAlt:
+                type: text
+                label: Image alt text
+            link:
+                type: url
+                label: Link

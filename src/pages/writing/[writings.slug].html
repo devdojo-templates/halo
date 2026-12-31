@@ -1,0 +1,11 @@
+<!--
+    The dynamic essay page: serves /writing/{slug} for every entry in
+    src/data/collections/writings.json, with $writings bound to the
+    entry whose slug matches the URL. Add an essay by adding an entry
+    there — no new page file needed. The body is the entry's content HTML,
+    styled by the .prose rules in src/css/site.css.
+-->
+<LayoutsPost :title="writings.title" :description="writings.description" backLabel="Writing" backLink="/writing">
+    <SectionsWritingHeader :dateFormatted="writings.dateFormatted" :readTime="writings.readTime" :title="writings.title" :description="writings.description"/>
+    <SectionsWritingBody :content="writings.content"/>
+</LayoutsPost>

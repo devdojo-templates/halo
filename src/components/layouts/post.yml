@@ -1,0 +1,21 @@
+# The visual editor's contract for layouts/post.html.
+title: Detail layout
+description: The reading shell for project and writing pages — back link, logo, and footer
+fields:
+    title:
+        type: text
+        label: Page title
+        default: "Untitled"
+    description:
+        type: textarea
+        label: Meta description
+        rows: 2
+        default: ""
+    backLabel:
+        type: text
+        label: Back link label
+        default: "Projects"
+    backLink:
+        type: url
+        label: Back link URL
+        default: "/"

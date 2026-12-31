@@ -1,0 +1,17 @@
+# The visual editor's contract for sections/interests.html.
+title: Interests
+description: A wrapping cloud of chips fed by the interests collection
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "What I'm into right now"
+    interests:
+        type: repeater
+        label: Interests
+        item_label: label
+        add_button_label: Add interest
+        sub_fields:
+            label:
+                type: text
+                label: Label

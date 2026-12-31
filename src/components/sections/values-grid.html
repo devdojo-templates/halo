@@ -1,0 +1,18 @@
+<Props heading="How I work" /><!--
+    The values grid — a two-by-two of principles under one hairline rule,
+    not cards: the whitespace between them does the separating. Fed by the
+    global values collection; one column on phones, two from sm up.
+-->
+<section class="py-10 pb-16 sm:py-14 sm:pb-24">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <h2 class="max-w-[24ch] font-display text-2xl font-semibold tracking-tight text-balance" data-reveal>{heading}</h2>
+        <dl class="mt-8 grid grid-cols-1 gap-y-8 border-t border-line pt-8 sm:grid-cols-2 sm:gap-x-12" data-reveal>
+            <Foreach values="item">
+            <div>
+                <dt class="text-base font-semibold text-ink">{item.title}</dt>
+                <dd class="mt-2 max-w-[52ch] text-base/6 text-pretty text-muted sm:text-sm/6">{item.description}</dd>
+            </div>
+            </Foreach>
+        </dl>
+    </div>
+</section>

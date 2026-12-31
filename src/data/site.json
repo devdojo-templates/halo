@@ -1,0 +1,8 @@
+{
+    "name": "Halo",
+    "nav_links": [
+        { "key": "home", "label": "Projects", "href": "/" },
+        { "key": "writing", "label": "Writing", "href": "/writing" },
+        { "key": "about", "label": "About", "href": "/about" }
+    ]
+}

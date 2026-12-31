@@ -1,0 +1,37 @@
+# The visual editor's contract for components/footer.html.
+title: Footer
+description: Identity block, footer links, and the copy-email contact column
+fields:
+    name:
+        type: text
+        label: Name
+        default: "Noa Winters"
+    bio:
+        type: textarea
+        label: Bio
+        rows: 2
+        default: "Product designer focused on calm interfaces, honest systems, and words that pull their weight."
+    linksHeading:
+        type: text
+        label: Links heading
+        default: "Links"
+    contactHeading:
+        type: text
+        label: Contact heading
+        default: "Contact"
+    email:
+        type: text
+        label: Email address
+        default: "hello@noawinters.com"
+    scheduleLabel:
+        type: text
+        label: Schedule link label
+        default: "Schedule a call"
+    scheduleLink:
+        type: url
+        label: Schedule link URL
+        default: "https://cal.com"
+    copyright:
+        type: text
+        label: Copyright line
+        default: "© 2026 Noa Winters"

@@ -1,0 +1,37 @@
+# The visual editor's contract for components/hero.html.
+title: Identity hero
+description: The persistent profile block — avatar, name, bio, and two pill actions
+fields:
+    avatar:
+        type: image
+        label: Avatar
+        default: "/images/avatar.jpg"
+    avatarAlt:
+        type: text
+        label: Avatar alt text
+        default: "Portrait of Noa Winters"
+    name:
+        type: text
+        label: Name
+        default: "Noa Winters"
+    bio:
+        type: textarea
+        label: Bio
+        rows: 2
+        default: "Product designer focused on calm interfaces, honest systems, and words that pull their weight."
+    primaryLabel:
+        type: text
+        label: Primary button label
+        default: "My latest work"
+    primaryLink:
+        type: url
+        label: Primary button link
+        default: "/work/meridian"
+    secondaryLabel:
+        type: text
+        label: Secondary button label
+        default: "Let's chat"
+    secondaryLink:
+        type: url
+        label: Secondary button link
+        default: "mailto:hello@noawinters.com"

@@ -1,0 +1,6 @@
+# The visual editor's contract for sections/writing-body.html.
+# The body HTML is bound from the essay entry — edit it in the Content
+# drawer; nothing is per-instance here.
+title: Essay body
+description: The essay's rich content in the reading column
+fields: false

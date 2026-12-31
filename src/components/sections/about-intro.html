@@ -1,0 +1,30 @@
+<Props
+    photo="/images/about.jpg"
+    photoAlt="Noa writing in a notebook at a desk by the window"
+    photoCaption="Morning pages, most days"
+    heading="I design the quiet parts of software"
+    paragraphOne="I'm a product designer working on tools people open every day — finance apps, listening apps, the software that should fade into routine. Most of my work is deciding what a screen doesn't need."
+    paragraphTwo="I started out writing, and it never left the process: I draft every flow as prose before I draw it. If the sentence is confusing, the screen will be too — and sentences are cheaper to fix."
+    paragraphThree="Away from the desk I shoot film, keep too many notebooks, and read the kind of magazines that arrive twice a year. All of it feeds back into the work eventually."
+/><!--
+    The about intro: a tilted polaroid on the left, the introduction on the
+    right. The polaroid is a surface-framed photo with a handwritten-feel
+    caption — the one playful object on the site. It is self-start so the
+    frame hugs the photo instead of stretching to the text column height.
+-->
+<section class="py-10 sm:py-14">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-5 sm:gap-14">
+            <figure class="mx-auto w-64 max-w-full -rotate-2 self-start rounded-xl bg-surface p-3 pb-4 shadow-xl shadow-ink/10 ring-1 ring-line sm:col-span-2 sm:mx-0" data-reveal>
+                <img src="{photo}" alt="{photoAlt}" width="1000" height="1500" class="aspect-4/5 w-full rounded-lg object-cover">
+                <figcaption class="mt-3 text-center text-sm text-muted">{photoCaption}</figcaption>
+            </figure>
+            <div class="sm:col-span-3" data-reveal>
+                <h2 class="max-w-[24ch] font-display text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{heading}</h2>
+                <p class="mt-5 max-w-[58ch] text-lg/7 text-pretty text-muted sm:text-base/7">{paragraphOne}</p>
+                <p class="mt-4 max-w-[58ch] text-lg/7 text-pretty text-muted sm:text-base/7">{paragraphTwo}</p>
+                <p class="mt-4 max-w-[58ch] text-lg/7 text-pretty text-muted sm:text-base/7">{paragraphThree}</p>
+            </div>
+        </div>
+    </div>
+</section>

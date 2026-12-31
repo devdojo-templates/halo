@@ -1,0 +1,26 @@
+<Props
+    dateFormatted=""
+    readTime=""
+    title=""
+    description=""
+/><!--
+    The essay header — date, read time, title, and the standfirst. The
+    reading column is capped at 68ch but sits on the page container's left
+    edge, so it lines up with the back pill above and the footer below
+    rather than floating in the middle of the viewport. The entry's fields
+    arrive as bound attributes from the dynamic writing page; edit the
+    entry in the Content drawer.
+-->
+<section class="pt-10 sm:pt-14">
+    <div class="mx-auto w-full max-w-5xl px-5 sm:px-8">
+        <div class="max-w-[68ch]">
+            <p class="flex items-center gap-3 text-sm text-muted">
+                <span>{dateFormatted}</span>
+                <span aria-hidden="true">·</span>
+                <span>{readTime}</span>
+            </p>
+            <h1 class="mt-3 font-display text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{title}</h1>
+            <p class="mt-4 text-lg/7 text-pretty text-muted sm:text-base/7">{description}</p>
+        </div>
+    </div>
+</section>

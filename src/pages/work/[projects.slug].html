@@ -1,0 +1,12 @@
+<!--
+    The dynamic case-study page: serves /work/{slug} for every entry in
+    src/data/collections/projects.json, with $projects bound to the
+    entry whose slug matches the URL. Add a project by adding an entry
+    there — no new page file needed. The body is the entry's content HTML,
+    styled by the .prose rules in src/css/site.css.
+-->
+<LayoutsPost :title="projects.title" :description="projects.description" backLabel="Projects" backLink="/">
+    <SectionsWorkHeader :client="projects.client" :year="projects.year" :title="projects.title" :description="projects.description" :image="projects.image" :imageAlt="projects.imageAlt" :role="projects.role" :timeline="projects.timeline" :team="projects.team" :platform="projects.platform"/>
+    <SectionsWorkBody :content="projects.content"/>
+    <SectionsWorkMore :skip="projects.slug"/>
+</LayoutsPost>
